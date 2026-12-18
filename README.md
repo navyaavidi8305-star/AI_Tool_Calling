@@ -274,11 +274,17 @@ This project demonstrates practical implementation of:
 
 ## 🚀 Live Deployment
 
-**Backend URL:** https://ai-tool-calling-1.onrender.com
+### Frontend Application
+[AI Tool Calling – Live App](https://aitoolcallin-55hp4fgstn9c6q75ycfpfy.streamlit.app/)
 
-**API Documentation (Swagger):** https://ai-tool-calling-1.onrender.com/docs
+### Backend API
+[AI Tool Calling – Render](https://ai-tool-calling-1.onrender.com)
 
-**Health Check:** https://ai-tool-calling-1.onrender.com/api/health
+### API Documentation
+[Swagger UI](https://ai-tool-calling-1.onrender.com/docs)
+
+### Health Check
+[Backend Health Check](https://ai-tool-calling-1.onrender.com/api/health)
 
 
 ## License
