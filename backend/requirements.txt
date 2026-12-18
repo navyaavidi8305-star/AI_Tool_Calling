@@ -1,0 +1,10 @@
+
+fastapi
+uvicorn
+python-dotenv
+requests
+langchain
+langchain-core
+langchain-community
+langchain-tavily
+supabase
