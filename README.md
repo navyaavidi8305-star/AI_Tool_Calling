@@ -271,10 +271,20 @@ This project demonstrates practical implementation of:
 - External API integration.
 - Environment variable management.
 
+
+## 🚀 Live Deployment
+
+**Backend URL:** https://ai-tool-calling-1.onrender.com
+
+**API Documentation (Swagger):** https://ai-tool-calling-1.onrender.com/docs
+
+**Health Check:** https://ai-tool-calling-1.onrender.com/api/health
+
+
 ## License
 
 This project is developed for educational and learning purposes.
 
 ---
 
-**Developed by AVN**
+**Developed by Avidi Venkata Narasamma**
